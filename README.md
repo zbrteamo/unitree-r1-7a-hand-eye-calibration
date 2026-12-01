@@ -28,7 +28,9 @@ This repository provides a strict, fail-closed **Unitree R1-7a SDK integration**
 | **Fail-Closed Hand-Eye Quality Auditor (+ Unit Tests)** | Zero-dependency Python auditor rejecting missing keys, `PENDING` status, >0.50 px error, >20 ms skew, bad URDF hash, and state spikes | [scripts/audit_handeye_calibration.py](scripts/audit_handeye_calibration.py) · [tests](scripts/test_audit_handeye_calibration.py) |
 | **Strict Serial & URDF Pre-Flight Script (`set -euo pipefail`)** | Verifies `dialout` group, CPU arch, `/dev/ttyUSB*`, and exact `sha256sum -c` against an approved URDF checksum file | [scripts/verify_r1_7a_serial_and_urdf.sh](scripts/verify_r1_7a_serial_and_urdf.sh) |
 
-## 3. Companion Unitree Open-Source Repositories (4-Repo Cluster)
+## 3. Companion Unitree Open-Source Repositories (5-Repo Cluster)
+
+- **Awesome Unitree Master Index (19 Official Repos + 5 Hardware Matrices)**: [awesome-unitree-sdk2-ros2](https://github.com/zbrteamo/awesome-unitree-sdk2-ros2)
 
 - **Multi-Model Onboarding & G1 Selection Checklists**: [unitree-dev-onboarding-notes](https://github.com/zbrteamo/unitree-dev-onboarding-notes)
 
