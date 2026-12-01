@@ -1,0 +1,22 @@
+{
+  "synthetic_fixture": true,
+  "acceptance_status": "OBSERVED_SIGNED",
+  "robot_model": "Unitree_R1_7a",
+  "serial_number": "SYNTHETIC-BENCH-001",
+  "firmware_version": "v1.0.0-synthetic",
+  "r1_7a_sdk_commit": "cfd2d8f500000000000000000000000000000000",
+  "calibration_mode": "unicalib_v0_2_1_custom_dataset",
+  "focus_check_passed": true,
+  "auto_accept_verdict": true,
+  "reprojection_error_px": 0.31,
+  "max_cam_joint_skew_ms": 11.4,
+  "urdf_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "expected_urdf_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "episode_fsync_verified": true,
+  "operator_signoff": "CI-SYNTHETIC-FIXTURE",
+  "sample_joint_frames": [
+    {"ts_ms": 1000.0, "q_rad": [0.00, 0.10, -0.10, 0.20, 0.00, 0.05, 0.00]},
+    {"ts_ms": 1020.0, "q_rad": [0.01, 0.11, -0.09, 0.21, 0.01, 0.06, 0.01]},
+    {"ts_ms": 1040.0, "q_rad": [0.02, 0.12, -0.08, 0.22, 0.02, 0.07, 0.02]}
+  ]
+}
