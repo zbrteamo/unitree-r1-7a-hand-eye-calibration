@@ -12,6 +12,8 @@ This repository provides a strict, fail-closed **Unitree R1-7a SDK integration**
 
 ![Unitree Robotic Arms Matrix (R1-7a, Z1, D2 & Dexterous Hands)](assets/diagram_03_unitree_arms_matrix.webp)
 
+![Unitree Dex3-1 & Dex5-1 Dexterous Hands and LeRobot Integration Matrix](assets/diagram_05_dex_hands_lerobot_matrix.webp)
+
 ![GUMA Robotics Global Hardware & 1-on-1 Coaching Flow](assets/diagram_02_guma_global_coaching_flow.webp)
 
 ## 2. Guides, Acceptance Templates & Fail-Closed Scripts
@@ -49,6 +51,8 @@ This repository provides a strict, fail-closed **Unitree R1-7a SDK integration**
 - **Full R1-7a Arm SDK & Buying Guide (vs. Z1 / D2)**: <https://www.lllrobots.com/en/insights/unitree-r1-7a-arm-sdk2-buying-guide.html?utm_source=github&utm_medium=referral&utm_campaign=r1_7a_calibration>
 
 - **Request R1-7a / Dexterous Hand Quote & 1-on-1 Calibration Coaching**: <https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=r1_7a_calibration&source=r1-7a>
+
+- **Unitree Dex3-1 vs. Dex5-1 Dexterous Hands & LeRobot Integration Guide**: <https://www.lllrobots.com/en/insights/unitree-dex3-dex5-hands-lerobot-guide.html?utm_source=github&utm_medium=referral&utm_campaign=r1_7a_calibration>
 
 - **Related Guides & Live Demo**: [UniCalib & Teleimager Deep Guide](https://www.lllrobots.com/en/insights/unitree-unicalib-r1-7a-teleimager-hand-eye-calibration-guide.html?utm_source=github&utm_medium=referral&utm_campaign=r1_7a_calibration) · [Interactive 3D System Demo](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=referral&utm_campaign=r1_7a_calibration) · [GUMA Robotics Shanghai Showroom](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=referral&utm_campaign=r1_7a_calibration) · WhatsApp Business: [+86 199 0379 9558](https://wa.me/8619903799558)
 
