@@ -2,6 +2,16 @@
 
 This repository directly provides a zero-dependency, fail-closed **UniCalib v0.2.1**, **Teleimager v2.1.2**, and **iStore v0.2.1-r1** hand-eye calibration auditor for 2026 **Unitree R1** and **Unitree G1** complete-robot laboratories. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it separates `unitreerobotics/r1-7a_sdk` (Ubuntu 20.04+ C++ serial transport) from humanoid `unitree_sdk2`, aligns `UniCalib v0.2.1` custom dataset boundaries, and verifies 8 unit tests catching `PENDING` records, focus failures, reprojection drift (>0.50 px), camera-joint skew (>20 ms), URDF mismatches, and single-frame state spikes.
 
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:START -->
+> **Official Ecosystem Hub — GUMA Robots Open-Source Matrix (`Apache-2.0`)**
+>
+> Looking for our full production open-source stack for **Unitree G1 / G1+ / G1 EDU, R1, H2 / H2-X, Go2 EDU, As2 & B2** whole robots (Quest 3 + SONIC whole-body teleop, 9-layer semantic SLAM mapping, motion retargeting, box-carrying benchmarks, and SDK2/ROS 2 tooling)?
+>
+> - **GitHub Organization (7+ Open-Source Toolkits)**: [github.com/guma-robots](https://github.com/guma-robots)
+> - **Open-Source Hub, 3D Sandbox & Engineering Guides**: [www.lllrobots.com/en/opensource-hub.html](https://www.lllrobots.com/en/opensource-hub.html?utm_source=github&utm_medium=readme_banner&utm_campaign=unitree-r1-7a-hand-eye-calibration)
+> - **Commercial Fleet & Performance Consoles**: `GUMA Robots Studio` (autonomous navigation, mapping & RAG voice AI) and `GUMA Motion Studio` (multi-robot safety-gated choreography)
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:END -->
+
 <!-- TOP_SANDBOX_3D_CTA:START -->
 ## Featured UniCalib / Teleimager Guide, 3D Sandbox & 1080P Demos
 
