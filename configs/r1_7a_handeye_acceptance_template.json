@@ -1,0 +1,17 @@
+{
+  "acceptance_status": "PENDING",
+  "robot_model": "Unitree_R1_7a",
+  "serial_number": "PENDING",
+  "firmware_version": "PENDING",
+  "r1_7a_sdk_commit": "PENDING",
+  "calibration_mode": "PENDING",
+  "focus_check_passed": "PENDING",
+  "auto_accept_verdict": "PENDING",
+  "reprojection_error_px": "PENDING",
+  "max_cam_joint_skew_ms": "PENDING",
+  "urdf_sha256": "PENDING",
+  "expected_urdf_sha256": "PENDING",
+  "episode_fsync_verified": "PENDING",
+  "operator_signoff": "PENDING",
+  "sample_joint_frames": []
+}
