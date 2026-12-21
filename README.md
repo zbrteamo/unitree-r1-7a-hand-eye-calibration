@@ -1,16 +1,15 @@
 # Unitree R1-7a Hand-Eye Calibration Auditor (`UniCalib v0.2.1` & `Teleimager`)
 
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=unitree-r1-7a-hand-eye-calibration) | CN `400-160-6010` / Used `400-110-1606`
-> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=unitree-r1-7a-hand-eye-calibration) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=unitree-r1-7a-hand-eye-calibration) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=unitree-r1-7a-hand-eye-calibration) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=unitree-r1-7a-hand-eye-calibration)
-> **Custom Dev & Shanghai Showroom**: [**R1 / G1 Hand-Eye Calibration & Lab DAQ Dev**](https://www.lllrobots.com/daq.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=unitree-r1-7a-hand-eye-calibration) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=unitree-r1-7a-hand-eye-calibration)
+> **Engineer & Buyer Direct Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**3-Field Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-r1-7a-hand-eye-calibration) | CN `400-160-6010` / Pre-Owned `400-110-1606`
+> **New Unitree Export & Custom Dev**: [**goomrobot.com Wholesale Quote (EXW-DDP)**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-r1-7a-hand-eye-calibration) | [**DAQ Center & R1-7a Calibration**](https://goomrobot.com/en/daq.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-r1-7a-hand-eye-calibration) | [**Shanghai Showroom**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-r1-7a-hand-eye-calibration)
+> **48-Pt Checked Pre-Owned Unitree**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-r1-7a-hand-eye-calibration) | [**Used Valuation Guide**](https://robotandpet.com/en/guides/used-unitree-g1-go2-b2-valuation.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-r1-7a-hand-eye-calibration)
+> **Hardware Boundaries**: Stage choreography runs on **G1 / R1** only (`H1-2 / H2 / H2-X` are research & static display only); standard `B2 / B2-W / Go2-W` are `IP67` weatherproof only (`!= B2-Ex`, Zone 1/2 needs certified `B2-Ex`); `Go2 AIR / PRO` lack low-level `unitree_sdk2` (use `Go2 EDU`).
 
-| Quick Spec | Verified Engineering Scope |
+| Quick Spec | Verified Scope |
 |---|---|
-| **Target Hardware** | Unitree R1 / G1 EDU *(Go2 AIR/PRO lack low-level SDK2; B2/B2-W standard IP67 != B2-Ex)* |
-| **Core Stack** | RGB-D extrinsics, AprilTag / ChArUco TF check |
-| **Local Verification** | `python3 -m unittest discover -s tests` |
+| **Stack** | Unitree R1-7a Eye-in-Hand Calibration, TF Extrinsics, Python |
+| **Local Check** | `python3 -m unittest discover -s tests` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 This repository directly provides a zero-dependency, fail-closed **UniCalib v0.2.1**, **Teleimager v2.1.2**, and **iStore v0.2.1-r1** hand-eye calibration auditor for 2026 **Unitree R1** and **Unitree G1** complete-robot laboratories. Maintained by **GUMA Robotics (Shanghai)**—builders of **Robots Studio**, **Motion Studio**, and **DAQ Center**—it separates `unitreerobotics/r1-7a_sdk` (Ubuntu 20.04+ C++ serial transport) from humanoid `unitree_sdk2`, aligns `UniCalib v0.2.1` custom dataset boundaries, and verifies 8 unit tests catching `PENDING` records, focus failures, reprojection drift (>0.50 px), camera-joint skew (>20 ms), URDF mismatches, and single-frame state spikes.
